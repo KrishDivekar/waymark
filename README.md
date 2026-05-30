@@ -1,36 +1,26 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 📍 Waymark — AI-Powered Localized Startup Navigator
 
-## Getting Started
+Waymark is a product-focused application designed to bridge the gap between abstract business concepts and highly detailed, execution-ready real-world strategies. Instead of generic conversational AI output, Waymark engineers context-aware, step-by-step pathfinders mapping out compliance, technical milestones, and regional business requirements.
 
-First, run the development server:
+## 🚀 Core Features & Architecture
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+- **Contextual Deterministic Mapping:** Transforms high-level user ideas into hyper-localized roadmaps incorporating specific compliance parameters (e.g., GST, FSSAI, MSME requirements).
+- **Dynamic Schema Architecture:** Powered by PostgreSQL `JSONB` column mapping to store and query complex, fluid multi-step user roadmap states with zero database bloat.
+- **High-Velocity AI Orchestration:** Integrates the Google Gemini 2.0 Flash engine using structured prompt engineering to guarantee lightning-fast data returns.
+- **Premium User Experience:** Built using Next.js 16 Server Actions and React 19, wrapped inside a fluid glassmorphism UI with custom physics-backed micro-animations via Framer Motion.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🛠️ System Workflow
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+1. **User Input:** User submits a rough business idea or feature intent.
+2. **AI Processing Layer:** Gemini 2.0 Flash processes the intent against localized parameter data layers.
+3. **Structured Storage:** The generated detailed steps are validated and stored dynamically within Supabase/PostgreSQL.
+4. **State Persistence:** Users track progress across deep-nested subtasks with instant UI updates.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 🏃‍♂️ Local Development Setup
 
-## Learn More
+To run this project locally:
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+1. **Clone the repository:**
+   ```bash
+   git clone [https://github.com/KrishDivekar/waymark.git](https://github.com/KrishDivekar/waymark.git)
+   cd waymark
